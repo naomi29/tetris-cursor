@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>테트리스</h1>
+      <p class="subtitle">HTML · CSS · JavaScript 학습용 프로젝트</p>
+    </header>
+
+    <main class="game-layout">
+      <section class="board-section" aria-label="게임 보드">
+        <div id="board" class="board"></div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>점수</h2>
+          <p id="score" class="score-value">0</p>
+        </section>
+
+        <section class="panel">
+          <h2>게임</h2>
+          <div class="button-group">
+            <button id="start-btn" type="button">시작</button>
+            <button id="restart-btn" type="button">재시작</button>
+          </div>
+          <p id="status" class="status">대기 중</p>
+        </section>
+
+        <section class="panel">
+          <h2>조작법</h2>
+          <ul class="controls-list">
+            <li><kbd>←</kbd> 왼쪽 이동</li>
+            <li><kbd>→</kbd> 오른쪽 이동</li>
+            <li><kbd>↓</kbd> 한 칸 빠르게 내리기</li>
+            <li><kbd>↑</kbd> 블록 회전</li>
+            <li><kbd>Space</kbd> 즉시 낙하 (hard drop)</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
