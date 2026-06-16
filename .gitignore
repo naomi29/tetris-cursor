@@ -1,0 +1,26 @@
+# Cursor / IDE
+.cursor/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies (if added later)
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+
+# Logs
+*.log
+npm-debug.log*
